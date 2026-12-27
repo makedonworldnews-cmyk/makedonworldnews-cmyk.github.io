@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:38:05Z",
+  "updatedAt": "2026-12-27T01:54:30Z",
   "groups": [
     {
       "region": "Македонија",
@@ -9,6 +9,12 @@
           "title": "⚠️ Не може да се вчита (извор/timeout)",
           "link": "https://mia.mk/rss",
           "published": ""
+        },
+        {
+          "source": "Makfax",
+          "title": "(Видео) Сити го преживеа киксот на Донарума, победи во Њукасл",
+          "link": "https://makfax.com.mk/sport/video-siti-go-prezhivea-kiksot-na-donaruma-pobedi-vo-njukasl/",
+          "published": "Sat, 26 Dec 2026 22:20:04 +0000"
         },
         {
           "source": "Makfax",
@@ -35,46 +41,28 @@
           "published": "Sat, 26 Dec 2026 21:19:05 +0000"
         },
         {
-          "source": "Makfax",
-          "title": "„Стоп за врсничкото насилство“: Родители, ученици и граѓани протестираа пред училиштето во Ѓорче Петров",
-          "link": "https://makfax.com.mk/makedonija/stop-za-vrsnichkoto-nasilstvo-roditeli-uchenici-i-gragani-protestiraa-pred-uchilishteto-vo-gorche-petrov/",
-          "published": "Sat, 26 Dec 2026 20:28:06 +0000"
-        },
-        {
           "source": "NetPress",
-          "title": "Андреева и Сабаленка во финалето на егзибицискиот турнир во Јужна Кореја",
-          "link": "https://netpress.com.mk/andreeva-i-sabalenka-vo-finaleto-na-egzibicziskiot-turnir-vo-juzhna-koreja/",
-          "published": "Sat, 26 Dec 2026 22:15:20 +0000"
-        },
-        {
-          "source": "NetPress",
-          "title": "Притвор за еден од тројцата осомничени од велешкото село Сливник кои со нож повредија младо момче",
-          "link": "https://netpress.com.mk/pritvor-za-eden-od-trojczata-osomnicheni-od-veleshkoto-selo-slivnik-koi-so-nozh-povredija-mlado-momche/",
-          "published": "Sat, 26 Dec 2026 22:02:55 +0000"
-        },
-        {
-          "source": "NetPress",
-          "title": "Израел верува дека убил висок функционер на Хезболах во Либан",
-          "link": "https://netpress.com.mk/izrael-veruva-deka-ubil-visok-funkczioner-na-hezbolah-vo-liban/",
-          "published": "Sat, 26 Dec 2026 21:59:44 +0000"
-        },
-        {
-          "source": "NetPress",
-          "title": "Хал и Ливерпул одиграа нерешено",
-          "link": "https://netpress.com.mk/hal-i-liverpul-odigraa-neresheno/",
-          "published": "Sat, 26 Dec 2026 21:50:23 +0000"
-        },
-        {
-          "source": "NetPress",
-          "title": "Ајзенкот ги негира тврдењата дека Израел има намера да се повлече од Сирија",
-          "link": "https://netpress.com.mk/ajzenkot-gi-negira-tvrdenata-deka-izrael-ima-namera-da-se-povleche-od-sirija/",
-          "published": "Sat, 26 Dec 2026 21:45:01 +0000"
+          "title": "⚠️ Не може да се вчита (извор/timeout)",
+          "link": "https://netpress.com.mk/feed/",
+          "published": ""
         }
       ]
     },
     {
       "region": "Свет",
       "items": [
+        {
+          "source": "BBC",
+          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 27 Dec 2026 00:38:41 GMT"
+        },
+        {
+          "source": "BBC",
+          "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+          "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 27 Dec 2026 00:40:13 GMT"
+        },
         {
           "source": "BBC",
           "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -89,51 +77,39 @@
         },
         {
           "source": "BBC",
-          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 26 Dec 2026 21:38:10 GMT"
-        },
-        {
-          "source": "BBC",
           "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
           "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
           "published": "Sat, 26 Dec 2026 19:03:59 GMT"
         },
         {
-          "source": "BBC",
-          "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-          "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-          "published": "Sat, 26 Dec 2026 18:27:47 GMT"
+          "source": "Al Jazeera",
+          "title": "Arab bus driver attacked by group of yeshiva Jews",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+          "published": "Sun, 27 Dec 2026 00:12:17 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Halal butchery in France faces online Islamophobic attacks",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-          "published": "Sat, 26 Dec 2026 21:44:53 +0000"
+          "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+          "link": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+          "published": "Sun, 27 Dec 2026 00:00:02 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-          "published": "Sat, 26 Dec 2026 21:37:24 +0000"
+          "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+          "published": "Sun, 27 Dec 2026 00:00:00 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Poland and Finland report new Russian military airspace violations",
-          "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-          "published": "Sat, 26 Dec 2026 21:25:48 +0000"
+          "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+          "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+          "published": "Sat, 26 Dec 2026 23:53:03 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Hand signal saves pregnant domestic abuse victim in the UK",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
-          "published": "Sat, 26 Dec 2026 21:21:51 +0000"
-        },
-        {
-          "source": "Al Jazeera",
-          "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
-          "link": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
-          "published": "Sat, 26 Dec 2026 20:47:28 +0000"
+          "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+          "link": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+          "published": "Sat, 26 Dec 2026 23:26:07 +0000"
         }
       ]
     }
