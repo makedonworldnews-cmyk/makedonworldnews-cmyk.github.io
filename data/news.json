@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:01:14Z",
+  "updatedAt": "2027-01-02T01:10:58Z",
   "groups": [
     {
       "region": "Македонија",
@@ -9,6 +9,18 @@
           "title": "⚠️ Не може да се вчита (извор/timeout)",
           "link": "https://mia.mk/rss",
           "published": ""
+        },
+        {
+          "source": "Makfax",
+          "title": "Бројот на милијардери во светот за прв пат надмина 3.000",
+          "link": "https://makfax.com.mk/svet/brojot-na-milijarderi-vo-svetot-za-prv-pat-nadmina-3-000/",
+          "published": "Fri, 01 Jan 2027 20:54:32 +0000"
+        },
+        {
+          "source": "Makfax",
+          "title": "(Видео) Градоначалникот на Њујорк, Мамдани, посвои две мачки",
+          "link": "https://makfax.com.mk/svet/video-gradonachalnikot-na-njujork-mamdani-posvoi-dve-machki/",
+          "published": "Fri, 01 Jan 2027 20:15:45 +0000"
         },
         {
           "source": "Makfax",
@@ -29,46 +41,34 @@
           "published": "Fri, 01 Jan 2027 18:33:27 +0000"
         },
         {
-          "source": "Makfax",
-          "title": "(Видео) Астронаут го снимил новогодишниот огномет во Европа од вселената, сцените изгледаат нереално",
-          "link": "https://makfax.com.mk/svet/video-astronaut-go-snimil-novogodishniot-ognomet-vo-evropa-od-vselenata-scenite-izgledaat-nerealno/",
-          "published": "Fri, 01 Jan 2027 18:11:21 +0000"
-        },
-        {
-          "source": "Makfax",
-          "title": "Кошта: Проширувањето ја прави Европа посилна",
-          "link": "https://makfax.com.mk/svet/koshta-proshiruvanjeto-ja-pravi-evropa-posilna/",
-          "published": "Fri, 01 Jan 2027 17:49:04 +0000"
+          "source": "NetPress",
+          "title": "САД и Израел потврдија нови напади врз Иран, експлозии низ целата земја",
+          "link": "https://netpress.com.mk/sad-i-izrael-potvrdija-novi-napadi-vrz-iran-eksplozii-niz-czelata-zemja/",
+          "published": "Sat, 02 Jan 2027 00:10:10 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Велика Британија итно го евакуира персоналот од Иран! Дали се подготвува нов напад?",
-          "link": "https://netpress.com.mk/velika-britanija-itno-go-evakuira-personalot-od-iran-dali-se-podgotvuva-nov-napad/",
-          "published": "Fri, 01 Jan 2027 19:57:20 +0000"
+          "title": "Силниот снег и лошото време ги попречуваат спасувачките напори по лавината во Кашмир",
+          "link": "https://netpress.com.mk/silniot-sneg-i-loshoto-vreme-gi-poprechuvaat-spasuvachkite-napori-po-lavinata-vo-kashmir/",
+          "published": "Fri, 01 Jan 2027 23:25:25 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Почина уште еден млад фудбалер на јужноафриканскиот шампион",
-          "link": "https://netpress.com.mk/pochina-ushte-eden-mlad-fudbaler-na-juzhnoafrikanskiot-shampion/",
-          "published": "Fri, 01 Jan 2027 19:27:23 +0000"
+          "title": "Бурата Ерик донесе поплави, силен ветер и 50 000 домаќинства останаа без во Франција",
+          "link": "https://netpress.com.mk/burata-erik-donese-poplavi-silen-veter-i-50-000-domakinstva-ostanaa-bez-vo-franczija/",
+          "published": "Fri, 01 Jan 2027 21:59:06 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Меџити: Раѓањето на Алина е најубавата вест на почетокот на 2027 година",
-          "link": "https://netpress.com.mk/medhiti-raganeto-na-alina-e-najubavata-vest-na-pochetokot-na-2027-godina/",
-          "published": "Fri, 01 Jan 2027 19:26:56 +0000"
+          "title": "Трамп: Потенцијалот на САД е голем, можеби поголем од кога било",
+          "link": "https://netpress.com.mk/tramp-potenczijalot-na-sad-e-golem-mozhebi-pogolem-od-koga-bilo/",
+          "published": "Fri, 01 Jan 2027 21:52:11 +0000"
         },
         {
           "source": "NetPress",
-          "title": "Зимска бура, поттикната од Ел Нињо, со денови го нарушува животот во Калифорнија",
-          "link": "https://netpress.com.mk/zimska-bura-pottiknata-od-el-nino-so-denovi-go-narushuva-zhivotot-vo-kalifornija/",
-          "published": "Fri, 01 Jan 2027 19:23:45 +0000"
-        },
-        {
-          "source": "NetPress",
-          "title": "Стапи на сила царината од 15 отсто на увоз на рафиниран бакар во САД",
-          "link": "https://netpress.com.mk/stapi-na-sila-czarinata-od-15-otsto-na-uvoz-na-rafiniran-bakar-vo-sad/",
-          "published": "Fri, 01 Jan 2027 19:15:01 +0000"
+          "title": "Во Шпанија 52 жени се убиени во семејно насилство во 2026 година",
+          "link": "https://netpress.com.mk/vo-shpanija-52-zheni-se-ubieni-vo-semejno-nasilstvo-vo-2026-godina/",
+          "published": "Fri, 01 Jan 2027 21:46:25 +0000"
         }
       ]
     },
@@ -95,9 +95,9 @@
         },
         {
           "source": "BBC",
-          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
           "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-          "published": "Fri, 01 Jan 2027 16:22:45 GMT"
+          "published": "Fri, 01 Jan 2027 22:20:53 GMT"
         },
         {
           "source": "BBC",
@@ -107,33 +107,33 @@
         },
         {
           "source": "Al Jazeera",
-          "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-          "published": "Fri, 01 Jan 2027 19:23:44 +0000"
+          "title": "Explosions reported in Tel Aviv and Jerusalem",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 00:24:43 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
-          "link": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-          "published": "Fri, 01 Jan 2027 19:15:02 +0000"
+          "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+          "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+          "published": "Sat, 02 Jan 2027 00:00:00 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "What might happen if the global cost of living crisis continues?",
-          "link": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
-          "published": "Fri, 01 Jan 2027 18:37:02 +0000"
+          "title": "Trump says US and Israel have resumed strikes on Iran",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+          "published": "Fri, 01 Jan 2027 23:42:40 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-          "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
-          "published": "Fri, 01 Jan 2027 18:19:04 +0000"
+          "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+          "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+          "published": "Fri, 01 Jan 2027 23:37:25 +0000"
         },
         {
           "source": "Al Jazeera",
-          "title": "Cuba relying on China to develop drones, US intel assessment claims",
-          "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-          "published": "Fri, 01 Jan 2027 17:42:13 +0000"
+          "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+          "link": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+          "published": "Fri, 01 Jan 2027 23:32:57 +0000"
         }
       ]
     }
